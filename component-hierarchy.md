@@ -10,6 +10,9 @@
 * Components
   * `NavButtonsContainer` + `NavButtons`
     * State: `session` + `user`
+  * `Logo`
+
+## 
 
 ## Login + Signup Views
 * Components
@@ -23,6 +26,9 @@
   * `FollowSidebarContainer` + `FollowSidebar`
     * State: `follows` + `session`
 
-## 
+## Homepage
+* Components
+  * `ArtistIndexContainer` + `ArtistIndex`
+    * State: `artists` + `session`
 
 
