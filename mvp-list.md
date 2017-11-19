@@ -8,3 +8,8 @@
 
 ### 4. Songs
 * Users can create (upload), view (listen), edit, and update songs and the associated information (Title, album, artist, etc.)
+* Adequate Styling
+* Smooth, bug-free navigation (playback)
+* Adequate and appropriate seeding
+
+### 5. 
