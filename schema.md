@@ -28,4 +28,6 @@
 * `PATCH /api/tracks/:id/comments` -- edit comment
 * `DELETE /api/tracks/:id/comments/` -- delete comment
 
-##
+## follows (bonus)
+* `POST /api/follows/` -- follow a user
+* `DELETE /api/follows/` -- unfollow a user
