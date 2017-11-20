@@ -37,6 +37,20 @@
         imageUrl: "..."
       }
     }
+    comments: {
+      1: {
+        id: 1,
+        userId: 1,
+        trackId: 3,
+        body: "comment body",
+      },
+      2: {
+        id: 2,
+        userId: 2,
+        trackId: 5,
+        body: "comment body",
+      }
+    }
   },
 
   ui: {
