@@ -8,3 +8,6 @@
 
 ## User Page
 ![](images/user_page.jpg)
+
+## Track Page
+![](images/track_page.jpg)
