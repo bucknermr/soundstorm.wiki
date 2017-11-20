@@ -29,3 +29,9 @@
 * Components
   * `TracksIndexContainer` + `TracksIndex`
     * State: `users`, `tracks`, `session`
+
+## Upload / edit tracks page (modal?)
+* Components
+  * `TrackFormContainer` + `TrackForm`
+  * includes 'upload' button if creating a new song
+  * State: `tracks` (current track, if editing a song)
