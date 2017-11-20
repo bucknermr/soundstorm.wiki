@@ -35,4 +35,13 @@
 | `body`                      | string    | not null                           |
 | `created_at` / `updated_at` | datetime  | not null                           |
 
+bonus:
+## follows
+
+| column name                 | data type | details                            |
+|-----------------------------|-----------|------------------------------------|
+| `id`                        | integer   | not null, primary key              |
+| `followerId`                | integer   | not null, foreign key, indexed     |
+| `followeeId`                | integer   | not null, foreign key, indexed     |
+| `created_at` / `updated_at` | datetime  | not null                           |
 
