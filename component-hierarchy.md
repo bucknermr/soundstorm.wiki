@@ -39,8 +39,9 @@
 ## Footer
 * Components
   * `Footercontainer` + `Footer`
+    * Has links to GitHub, LinkedIn, etc.
 
 ## Music Player
 * Components
   * `FooterPlayerContainer` + `FooterPlayer`
-  * State: `currentTrack`
+    * State: `currentTrack`
