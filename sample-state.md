@@ -7,6 +7,7 @@
         username: "KellyChung",
         imageUrl: "...",
         tracks: [3, 6, 9],
+        comments: [1, 4],
         followers: 3,
         following: [5, 3, 2, 7]
       },
@@ -15,6 +16,7 @@
         username: "MatthewBuckner",
         imageUrl: "...",
         tracks: [1, 2, 4, 5, 7, 8],
+        comments: [3, 6, 7],
         followers: 3014825,
         following: [1, 4, 6, 8, 9]
       }
@@ -24,7 +26,7 @@
         id: 1,
         title: "song_name",
         userId: 1,                 // Unsure about duplicating info here; do I need
-        audio: "...?",             // to keep user info here?
+        audioUrl: "...?",             // to keep user info here?
         album: "album_name",
         imageUrl: "..."
       },
@@ -32,7 +34,7 @@
         id: 2,
         title: "other_song_name",
         userId: 2,
-        audio: "...?",
+        audioUrl: "...?",
         album: "other_album_name",
         imageUrl: "..."
       }
