@@ -9,4 +9,4 @@
 | `username`              | string    | not null, unique, indexed |
 | `session_token`         | string    | not null, indexed         |
 | `password_digest`       | string    | not null                  |
-| created_at / updated_at | datetime  | not null                  |
+| `created_at / updated_at` | datetime  | not null                  |
