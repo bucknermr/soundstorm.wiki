@@ -25,9 +25,6 @@
     * State: `users`, `session` (for 'edit' button if on your own page)
       * **bonus(?)**: `follows`
 
-  * **bonus(?)**: `FollowSidebarContainer` + `FollowSidebar`
-    * State: `follows` + `user` (for artist bio)
-
 ## Homepage
 * Components
   * `TracksIndexContainer` + `TracksIndex`
