@@ -23,7 +23,7 @@
       1: {
         id: 1,
         title: "song_name",
-        artist: "artist_name",
+        userId: 1,                 // Unsure about duplicating info here; do I need to keep user info here?
         audio: "...?",
         album: "album_name",
         imageUrl: "..."
@@ -31,7 +31,7 @@
       2: {
         id: 2,
         title: "other_song_name",
-        artist: "other_artist_name",
+        userId: 2,
         audio: "...?",
         album: "other_album_name",
         imageUrl: "..."
@@ -46,7 +46,7 @@
   },
 
   session: {
-    currentUser: {
+    currentUser: {                  // Should this just be a userId?
       id: 2,
       username: "MatthewBuckner",
       imageUrl: "...",
