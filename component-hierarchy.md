@@ -13,23 +13,29 @@
     * State: `session` (i.e. `currentUser`)
   * `Logo`
 
-## Login + Signup Views
+## Login + Signup Views (modal)
 * Components
-  * `SessionFormContainer` + `SessionForm` (modal)
+  * `SessionFormContainer` + `SessionForm`
     * State: `session`
-
-## Artist View
-* Components
-  * `TracksIndexContainer` + `TracksIndex`
-    * State: `tracks`, `users`, `comments` (and bonus: `likes`), `session` (for 'edit' if on your own page)
-  * `UserSidebarContainer` + `UserSidebar`
-    * State: `users`, `session` (for 'edit' button if on your own page)
-      * **bonus(?)**: `follows`
 
 ## Homepage
 * Components
   * `TracksIndexContainer` + `TracksIndex`
     * State: `users`, `tracks`, `session`
+
+## Artist View
+* Components
+  * `TracksIndexContainer` + `TracksIndex`
+    * `TrackIndexItem`
+    * State: `tracks`, `users`, `comments` (and bonus: `likes`), `session` (for 'edit' if on your own page)
+  * `UserSidebarContainer` + `UserSidebar`
+    * State: `users`, `session` (for 'edit' button if on your own page)
+      * **bonus(?)**: `follows`
+
+## Track View
+* Components
+  * `TrackShow`
+    * State: `tracks`, `session`
 
 ## Upload / Edit Tracks Views (modal?)
 * Components
