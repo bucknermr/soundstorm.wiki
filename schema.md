@@ -20,7 +20,8 @@
 | `title`                     | string    | not null                           |
 | `album`                     | string    |                                    |
 | `description`               | text      |                                    |
-| `url`                       | string    | not null                           |
+| `image_url`                 | string    | not null                           |
+| `audio_url`                 | string    | not null                           |
 | `created_at` / `updated_at` | datetime  | not null                           |
 
 ## comments
