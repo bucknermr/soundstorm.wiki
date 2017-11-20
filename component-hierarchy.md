@@ -51,4 +51,4 @@
 ## Music Player
 * Components
   * `FooterPlayerContainer` + `FooterPlayer`
-    * State: `ui`
+    * State: `ui`? (current song)
