@@ -41,8 +41,9 @@
 
   ui: {
     currentSong: "...?",
-    playing: true/false?
-    '...?'
+    playing: true/false?,
+    loading: true/false?,
+    '...?',
   },
 
   session: {
