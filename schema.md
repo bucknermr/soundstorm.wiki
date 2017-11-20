@@ -15,7 +15,8 @@
 * `POST /api/session` -- login
 * `DELETE /api/session` -- logout
 
-### tracks    // separate request for track info and for playing a track? what does this look like?
+### tracks
+   // separate request for track info and for playing a track? what does this look like?
 * `GET /api/tracks` -- returns tracks info for tracks index
 * `GET /api/tracks/:id` -- returns track info for track show page (including comments)
 * `POST /api/tracks` -- creating a track
