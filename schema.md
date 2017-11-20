@@ -35,8 +35,7 @@
 | `body`                      | string    | not null                           |
 | `created_at` / `updated_at` | datetime  | not null                           |
 
-bonus:
-## follows
+## Bonus: follows
 
 | column name                 | data type | details                            |
 |-----------------------------|-----------|------------------------------------|
