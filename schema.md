@@ -10,3 +10,27 @@
 | `session_token`             | string    | not null, indexed         |
 | `password_digest`           | string    | not null                  |
 | `created_at` / `updated_at` | datetime  | not null                  |
+
+## tracks
+
+| column name                 | data type | details                            |
+|-----------------------------|-----------|------------------------------------|
+| `id`                        | integer   | not null, primary key              |
+| `userId`                    | integer   | not null, foreign key, indexed     |
+| `title`                     | string    | not null                           |
+| `album`                     | string    |                                    |
+| `description`               | text      |                                    |
+| `url`                       | string    | not null                           |
+| `created_at` / `updated_at` | datetime  | not null                           |
+
+## comments
+
+| column name                 | data type | details                            |
+|-----------------------------|-----------|------------------------------------|
+| `id`                        | integer   | not null, primary key              |
+| `userId`                    | integer   | not null, foreign key, indexed     |
+| `trackId`                   | integer   | not null, foreign key, indexed     |
+| `body`                      | string    | not null                           |
+| `created_at` / `updated_at` | datetime  | not null                           |
+
+
