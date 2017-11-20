@@ -23,6 +23,7 @@
       1: {
         id: 1,
         title: "song_name",
+        artist: "artist_name",
         audio: "...?",
         album: "album_name",
         imageUrl: "..."
@@ -30,8 +31,9 @@
       2: {
         id: 2,
         title: "other_song_name",
+        artist: "other_artist_name",
         audio: "...?",
-        album: "album_name",
+        album: "other_album_name",
         imageUrl: "..."
       }
     }
