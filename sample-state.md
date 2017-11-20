@@ -23,8 +23,8 @@
       1: {
         id: 1,
         title: "song_name",
-        userId: 1,                 // Unsure about duplicating info here; do I need to keep user info here?
-        audio: "...?",
+        userId: 1,                 // Unsure about duplicating info here; do I need
+        audio: "...?",             // to keep user info here?
         album: "album_name",
         imageUrl: "..."
       },
