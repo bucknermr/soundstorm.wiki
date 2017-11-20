@@ -23,11 +23,20 @@
 * `PATCH /api/tracks/:id` -- edit track info
 * `DELETE /api/tracks/:id` -- delete a track
 
-## comments
+### comments
 * `POST /api/tracks/:id/comments` -- create comment
 * `PATCH /api/tracks/:id/comments` -- edit comment
 * `DELETE /api/tracks/:id/comments/` -- delete comment
 
-## follows (bonus)
+### follows (bonus)
 * `POST /api/follows/` -- follow a user
 * `DELETE /api/follows/` -- unfollow a user
+
+## Frontend Routes
+---------------
+`/` homepage
+`/users/:id` user show page
+`/tracks/:id` track show page
+
+
+
