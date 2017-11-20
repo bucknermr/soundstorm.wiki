@@ -7,7 +7,7 @@
         username: "KellyChung",
         imageUrl: "...",
         tracks: [3, 6, 9],
-        followerCount: 3,
+        followers: 3,
         following: [5, 3, 2, 7]
       },
       2: {
@@ -24,18 +24,22 @@
         id: 1,
         title: "song_name",
         audio: "...?",
+        album: "album_name",
         imageUrl: "..."
       },
       2: {
         id: 2,
         title: "other_song_name",
         audio: "...?",
+        album: "album_name",
         imageUrl: "..."
       }
     }
   },
 
   ui: {
+    currentSong: "...?",
+    playing: true/false?
     '...?'
   },
 
@@ -43,7 +47,10 @@
     currentUser: {
       id: 2,
       username: "MatthewBuckner",
-      imageUrl: "..."
+      imageUrl: "...",
+      tracks: [1, 2, 4, 5, 7, 8],
+      followers: 3014825,
+      following: [1, 4, 6, 8, 9]
     }
   }
 };
