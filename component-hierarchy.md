@@ -35,7 +35,7 @@
 ## Track View
 * Components
   * `TrackShow`
-    * State: `tracks`, `session`
+    * State: `tracks`, `comments`, `session`
 
 ## Upload / Edit Tracks Views (modal?)
 * Components
