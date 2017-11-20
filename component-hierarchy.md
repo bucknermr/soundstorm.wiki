@@ -5,6 +5,7 @@
   * `NavBar`
   * `MainPage`
   * `Footer`
+  * `MusicPlayer`
 
 ## NavBar
 * Components
@@ -30,7 +31,7 @@
   * `TracksIndexContainer` + `TracksIndex`
     * State: `users`, `tracks`, `session`
 
-## Upload / edit tracks pages (modal?)
+## Upload / Edit Tracks Views (modal?)
 * Components
   * `TrackFormContainer` + `TrackForm`
     * includes 'upload' button if creating a new song
