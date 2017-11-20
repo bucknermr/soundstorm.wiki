@@ -35,3 +35,12 @@
   * `TrackFormContainer` + `TrackForm`
   * includes 'upload' button if creating a new song
   * State: `tracks` (current track, if editing a song)
+
+## Footer
+* Components
+  * `Footercontainer` + `Footer`
+
+## Music Player
+* Components
+  * `FooterPlayerContainer` + `FooterPlayer`
+  * State: `currentTrack`
