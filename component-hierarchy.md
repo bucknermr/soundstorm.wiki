@@ -9,8 +9,12 @@
 
 ## NavBar
 * Components
-  * `NavButtonsContainer` + `NavButtons`
-    * State: `session` (i.e. `currentUser`)
+  * `NavButtonsContainer`
+    * `NavButtons` -- includes Logo, Home
+      * `Sign in` + `Create account` when logged out
+      * `userDropdown` when logged out
+    * `Searchbar`
+    * State: `session` (i.e. `currentUser`), location (simplified nav bar on homepage)
   * `Logo`
 
 ## Login + Signup Views (modal)
@@ -18,24 +22,34 @@
   * `SessionFormContainer` + `SessionForm`
     * State: `session`
 
-## Homepage
+## Homepage    // if I get to adding follows, this page will be different upon sign in //
 * Components
-  * `TracksIndexContainer` + `TracksIndex`
-    * State: `users`, `tracks`, `session`
+  * `HomeTracksIndexContainer` + `HomeTracksIndex` + `HomeTracksIndexItem`
+    * State: `tracks`, `artists`, `session`
 
 ## Artist View
 * Components
-  * `TracksIndexContainer` + `TracksIndex`
-    * `TrackIndexItem`
-    * State: `tracks`, `users`, `comments` (and bonus: `likes`), `session` (for 'edit' if on your own page)
-  * `UserSidebarContainer` + `UserSidebar`
-    * State: `users`, `session` (for 'edit' button if on your own page)
-      * **bonus(?)**: `follows`
+  * `TracksIndexContainer` + `TracksIndex` + `TracksIndexItem`
+    * State: `artistDetail`, `tracks`
+    * State: `tracks`, `comments`, `session` (for 'edit' if on your own page)
+  * `ArtistSidebarContainer` + `ArtistSidebar`
+    * State: `artistDetail`, `session` (for 'edit' button if on your own page)
+
+## Search View
+* Components
+// this is for the 'everything' search, but not sure how I would implement this; might skip it for now.
+  * `SearchIndexContainer` + `SearchIndex` + `SearchIndexItem`
+    * `SearchIndexItem` renders either a `TrackIndexItem` or a `UserIndexItem`
+
+  * `TracksIndexContainer` + `TracksIndex` + `TracksIndexItem`
+    * State: `tracks`, `artists`, `session`
+  * `ArtistsIndexContainer` + `ArtistsIndex` + `ArtistsIndexItem`
+    * State: `artists`
 
 ## Track View
 * Components
-  * `TrackShow`
-    * State: `tracks`, `comments`, `session`
+  * `TrackShowContainer` + `TrackShow`
+    * State: `trackDetail`, `artistDetail`, `comments`, `session`
 
 ## Upload / Edit Tracks Views (modal?)
 * Components
