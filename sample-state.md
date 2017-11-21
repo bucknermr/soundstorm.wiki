@@ -1,76 +1,101 @@
 ```
 {
   entities: {
-    users: {
+    artists: {
       1: {
         id: 1,
-        username: "KellyChung",
+        name: "Kelly Chung",
         imageUrl: "...",
-        tracks: [3, 6, 9],
-        comments: [1, 4],
-        followers: 3,
-        following: [5, 3, 2, 7]
+        tracks: 4,       // shows number of tracks, for search page
+        followers: 3
       },
       2: {
         id: 2,
-        username: "MatthewBuckner",
+        name: "Matthew Buckner",
         imageUrl: "...",
-        tracks: [1, 2, 4, 5, 7, 8],
-        comments: [3, 6, 7],
+        tracks: 12,
         followers: 3014825,
-        following: [1, 4, 6, 8, 9]
       }
     },
-    tracks: {
+
+    artistDetail: {     // Data for user show page
+      id: 1,
+      name: "artist name",
+      imageUrl: '...',
+      bio: '...',
+      tracks: [1, 3, 4, 9],   // Use this data to send an additional
+      followers: 321            // ajax request for the relevant tracks
+    },
+
+    tracks: {     // for homepage, search page and artist page
       1: {
         id: 1,
         title: "song_name",
-        userId: 1,                 // Unsure about duplicating info here; do I need
-        audioUrl: "...?",             // to keep user info here?
-        album: "album_name",
+        artist: "artist_name",
+        audioUrl: "...?",
         imageUrl: "..."
       },
       2: {
         id: 2,
         title: "other_song_name",
-        userId: 2,
+        artist: "artist_name",
         audioUrl: "...?",
-        album: "other_album_name",
         imageUrl: "..."
       }
-    }
-    comments: {
-      1: {
+    },
+
+    trackDetail: {
+      id: 1,
+      title: "song_name",
+      artist: "artist name",
+      audioUrl: "...?",
+      imageUrl: "...",
+    },
+
+    // Ajax request for track show page will return a payload including
+      // all comments associated with track
+
+    comments: [     // ARRAY; sorted in backend by 'created_at'
+      {
         id: 1,
-        userId: 1,
-        trackId: 3,
         body: "comment body",
+        createdAt: '...',
+        author: {
+          id: 2,
+          name: 'name',
+          imageUrl: '...'
+        }
       },
-      2: {
+      {
         id: 2,
-        userId: 2,
-        trackId: 5,
         body: "comment body",
+        createdAt: '...',
+        author: {
+          id: 3,
+          name: 'other name',
+          imageUrl: '...'
+        }
       }
+    ],
+  },
+
+  session: {
+    currentUser: {
+      id: 2,
+      email: "email@example.com",
+      name: "User or Artist/Band Name",
+      imageUrl: '...?',
+      tracks: [1, 2, 4, 5, 7, 8],
+      comments: [3, 6, 7],
+      followers: 3014825,
+      following: [1, 4, 6, 8, 9]
     }
   },
 
   ui: {
     currentSong: "...?",
-    playing: true/false?,
-    loading: true/false?,
-    '...?',
+    playing: true,
+    loading: false
   },
-
-  session: {
-    currentUser: {                  // Should this just be a userId?
-      id: 2,
-      username: "MatthewBuckner",
-      imageUrl: "...",
-      tracks: [1, 2, 4, 5, 7, 8],
-      followers: 3014825,
-      following: [1, 4, 6, 8, 9]
-    }
-  }
 };
 ```
