@@ -1,3 +1,4 @@
+```
 {
   entities: {
     artists: {
@@ -97,3 +98,4 @@
     loading: false
   },
 };
+```
