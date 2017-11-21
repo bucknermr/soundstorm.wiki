@@ -59,8 +59,8 @@
       artistId: 2,
     },
 
-    // Ajax request for track show page will return a payload including
-      // all comments associated with track
+    // request for track show page will return all comments associated
+      // with track, along with artistDetail for the artist who owns the track
 
     comments: {     // QUESTION: should I keep this an object for fast lookup OR
       1: {          //  make an array (so i can sort in Rails by `created_at`)
