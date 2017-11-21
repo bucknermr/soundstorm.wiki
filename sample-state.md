@@ -16,7 +16,7 @@
       }
     },
 
-    artistDetail: {     // Data for user show page
+    artistDetail: {     // Data for artist show page
       id: 1,
       name: "artist name",
       imageUrl: '...',
@@ -25,7 +25,7 @@
     },
 
     tracks: {     // FOR: homepage, search page and artist page
-      1: {          // in case of search or homepage, we will query for users
+      1: {          // in case of search or homepage, we will query for artists
         id: 1,      // matching artistId's in selected tracks SO we can link to
         title: "song_name",     //artist page ( + hover effect)
         plays: 12,
@@ -54,7 +54,7 @@
 
     // request for track show page will return all comments associated
       // with track, along with artistDetail for the artist who owns the track
-      // and users who wrote those comments
+      // and all the artists who wrote those comments
 
     comments: {     // QUESTION: should I keep this an object for fast lookup OR
       1: {          //  make an array (so i can sort in Rails by `created_at`)
@@ -76,7 +76,7 @@
     currentUser: {
       id: 2,
       email: "email@example.com",
-      name: "User or Artist/Band Name",
+      name: "Artist/Band Name",
       imageUrl: '...?',
       bio: '...',
       tracks: [1, 2, 4, 5, 7, 8],
