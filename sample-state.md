@@ -59,27 +59,20 @@
 
     // request for track show page will return all comments associated
       // with track, along with artistDetail for the artist who owns the track
+      // and users who wrote those comments
 
     comments: {     // QUESTION: should I keep this an object for fast lookup OR
       1: {          //  make an array (so i can sort in Rails by `created_at`)
         id: 1,
         body: "comment body",
         createdAt: '...',
-        author: {
-          id: 2,
-          name: 'name',
-          imageUrl: '...'
-        }
+        authorId: 2           // points to an artist
       },
       2: {
         id: 2,
         body: "comment body",
         createdAt: '...',
-        author: {
-          id: 3,
-          name: 'other name',
-          imageUrl: '...'
-        }
+        authorId: 3
       }
     },
   },
