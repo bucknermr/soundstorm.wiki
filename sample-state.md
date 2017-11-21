@@ -31,6 +31,7 @@
       1: {
         id: 1,
         title: "song_name",
+        plays: 12,
         audioUrl: "...",
         imageUrl: "...",
         artistId: 3,               // adding this info so that we can link
@@ -39,6 +40,7 @@
       2: {
         id: 2,
         title: "other_song_name",
+        plays: 12,
         audioUrl: "...?",
         imageUrl: "...",
         artistId: 1,
@@ -50,10 +52,11 @@
       id: 1,
       title: "song_name",
       description: "song description",
-      artistName: "artist name",
-      artistId: 2,
+      plays: 52,
       audioUrl: "...?",
       imageUrl: "...",
+      artistName: "artist name",
+      artistId: 2,
     },
 
     // Ajax request for track show page will return a payload including
