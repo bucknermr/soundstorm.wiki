@@ -55,8 +55,6 @@
       plays: 52,
       audioUrl: "...?",
       imageUrl: "...",
-      artistName: "artist name",
-      artistId: 2,
     },
 
     // request for track show page will return all comments associated
