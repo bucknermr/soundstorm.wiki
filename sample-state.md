@@ -28,7 +28,8 @@
       1: {          // in case of search or homepage, we will query for artists
         id: 1,      // matching artistId's in selected tracks SO we can link to
         title: "song_name",     //artist page ( + hover effect)
-        plays: 12,
+        playsCount: 12,
+        commentCount: 3,
         audioUrl: "...",
         imageUrl: "...",
         artistId: 3,
@@ -36,7 +37,8 @@
       2: {
         id: 2,
         title: "other_song_name",
-        plays: 12,
+        playCount: 12,
+        commentCount: 17,
         audioUrl: "...?",
         imageUrl: "...",
         artistId: 1,
@@ -76,7 +78,7 @@
     currentUser: {
       id: 2,
       email: "email@example.com",
-      name: "Artist/Band Name",
+      name: "User or Artist/Band Name",
       imageUrl: '...?',
       bio: '...',
       tracks: [1, 2, 4, 5, 7, 8],
