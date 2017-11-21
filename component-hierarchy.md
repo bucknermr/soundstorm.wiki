@@ -22,7 +22,9 @@
   * `SessionFormContainer` + `SessionForm`
     * State: `session`
 
-## Homepage    // if I get to adding follows, this page will be different upon sign in //
+## Homepage    
+
+// if I get to adding follows, this page will be different upon sign in //
 * Components
   * `HomeTracksIndexContainer` + `HomeTracksIndex` + `HomeTracksIndexItem`
     * State: `tracks`, `artists`, `session`
