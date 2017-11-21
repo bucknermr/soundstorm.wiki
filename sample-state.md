@@ -7,14 +7,12 @@
         name: "Kelly Chung",
         imageUrl: "...",
         trackCount: 4,
-        followers: 3
       },
       2: {
         id: 2,
         name: "Matthew Buckner",
         imageUrl: "...",
         trackCount: 12,
-        followers: 3014825,
       }
     },
 
@@ -24,18 +22,16 @@
       imageUrl: '...',
       bio: '...',
       trackCount: 4,
-      followers: 321
     },
 
-    tracks: {     // for homepage, search page and artist page
-      1: {
-        id: 1,
-        title: "song_name",
+    tracks: {     // FOR: homepage, search page and artist page
+      1: {          // in case of search or homepage, we will query for users
+        id: 1,      // matching artistId's in selected tracks SO we can link to
+        title: "song_name",     //artist page ( + hover effect)
         plays: 12,
         audioUrl: "...",
         imageUrl: "...",
-        artistId: 3,               // adding this info so that we can link
-        artistName: "artist name",   //  directly to the artist show page
+        artistId: 3,
       },
       2: {
         id: 2,
@@ -44,7 +40,6 @@
         audioUrl: "...?",
         imageUrl: "...",
         artistId: 1,
-        artistname: "other artist name"
       }
     },
 
@@ -87,8 +82,6 @@
       tracks: [1, 2, 4, 5, 7, 8],
       trackCount: 6,
       comments: [3, 6, 7],
-      followers: 3014825,
-      following: [1, 4, 6, 8, 9]
     }
   },
 
@@ -97,5 +90,10 @@
     playing: true,
     loading: false
   },
+
+  errors: {
+    sessionErrors: [],
+    uploadErrors: []
+  }
 };
 ```
