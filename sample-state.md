@@ -85,6 +85,7 @@
       email: "email@example.com",
       name: "User or Artist/Band Name",
       imageUrl: '...?',
+      bio: '...',
       tracks: [1, 2, 4, 5, 7, 8],
       comments: [3, 6, 7],
       followers: 3014825,
