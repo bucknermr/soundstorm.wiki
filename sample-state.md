@@ -1,4 +1,3 @@
-```
 {
   entities: {
     artists: {
@@ -55,8 +54,8 @@
     // Ajax request for track show page will return a payload including
       // all comments associated with track
 
-    comments: [     // ARRAY; sorted in backend by 'created_at'
-      {
+    comments: {     // QUESTION: should I keep this an object for fast lookup OR
+      1: {          //  make an array (so i can sort in Rails by `created_at`)
         id: 1,
         body: "comment body",
         createdAt: '...',
@@ -66,7 +65,7 @@
           imageUrl: '...'
         }
       },
-      {
+      2: {
         id: 2,
         body: "comment body",
         createdAt: '...',
@@ -76,7 +75,7 @@
           imageUrl: '...'
         }
       }
-    ],
+    },
   },
 
   session: {
@@ -98,4 +97,3 @@
     loading: false
   },
 };
-```
