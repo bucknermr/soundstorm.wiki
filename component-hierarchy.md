@@ -37,6 +37,7 @@
 
 ## Search View
 * Components
+
 // this is for the 'everything' search, but not sure how I would implement this; might skip it for now.
   * `SearchIndexContainer` + `SearchIndex` + `SearchIndexItem`
     * `SearchIndexItem` renders either a `TrackIndexItem` or a `UserIndexItem`
