@@ -7,26 +7,26 @@
 ### 3. Hosting on Heroku
 
 ### 4. Song CRUD
-* Users can create (upload), view (index and show), and edit songs and their associated information (Title, album, artist, etc.)
+* Artists can create (upload), view (index and show), and edit songs and their associated information (Title, album, artist, etc.)
 * Adequate Styling
 * Smooth, bug-free navigation (playback)
 * Adequate and appropriate seeding
 
 ### 5. Song play and progress bar
-* Users can play songs
+* Artists can play songs
 * Songs play from progress bar (includes buttons for play/pause/next)
 * Continuous play while navigating the site
 * Adequate styling for progress bar
 
 ### 6. Comments
-* Users can comment on songs
+* Artists can comment on songs
 * Comment count displayed next to each song
 * Comments are displayed on the song show page
 * Adequate styling
 * Adequate and appropriate seeding
 
-### 7. User Pages
-* Users have pages, pages shows index of songs from that user
+### 7. Artist Pages
+* Artists have pages, pages shows index of songs from that artist
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeding
