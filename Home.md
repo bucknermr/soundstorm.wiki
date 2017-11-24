@@ -1,6 +1,6 @@
 Welcome to the soundstorm wiki!
 
-[Live](https://soundstorm-soundcloud-clone.herokuapp.com/#/stream)
+[Live](https://soundstorm-soundcloud-clone.herokuapp.com)
 
 # SoundStorm Design Documents
 
